@@ -3,9 +3,9 @@ We decided to use [npm](https://www.npmjs.com/) as our task runner. Why? Because
 But be sure you're not obligated to use npm scripts, feel free to use nothing or a task runner of your preference.
 
 # Installing
-The modules that are used are defined into `package.json`, to install the packages, open your terminal, go to the theme directory and type: `npm install`.
+The modules that are used are defined into `package.json`, to install the packages, open your terminal, go to the theme directory and type: `npm install`. That command will create a directory called `node_modules` and will store all the modules here. 
 
-That command will create a directory called `node_modules` and will store all the modules here. Once the modules are installed, you can use the npm scripts define in `package.json`.
+You must install globally the npm package gnomon, used to measure the time spent on each task. Type `npm install -g gnomon` to install it. Once the modules are installed, you can use the npm scripts define in `package.json`.
 
 # Commands
 

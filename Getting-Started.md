@@ -20,7 +20,7 @@ With the search and replace done, just go to your admin panel and activate your 
 
 # Developing
 
-Haste Starter bundle comes with lot's of WordPress templates, like index.php, header.php, footer.php, category.php and others. Just open with your editor and start working. There's already a functions.php that basically includes modules from `/inc` folder, each module is responsible to one aspect of the themes, like add theme supports, enqueue styles and scripts, register sidebars, create custom template tags and other stuff.
+Haste Starter bundle comes with lot's of WordPress templates, like index.php, header.php, footer.php, category.php and others. Just open with your editor and start working. There's already a functions.php that basically includes modules from `/inc` folder, each module is responsible for one aspect of the theme, like add theme supports, enqueue styles and scripts, register sidebars, create custom template tags and other stuff.
 
 ## Style
 The theme style are not in the `style.css`, but in the `assets/css/main.css`, so you can open that file and start working on your incridible theme design, or instead if you're comfortable with Sass, you can use it, changing the `.scss` files stored in `/src` folder.

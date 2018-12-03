@@ -1,6 +1,6 @@
 We decided to use [npm](https://www.npmjs.com/) as our task runner. Why? Because it's easy to set up, fast and realiable. We're using some really simples tasks like compile Sass and uglify JavaScript, and we already uses npm to install some modules like Bootstrap, so, why not use just it?
 
-But be sure you're not obligated to use npm scripts, feel free to use nothing or a task runner of your preference.
+But you're not obligated to use npm scripts, feel free to use nothing or a task runner of your preference.
 
 # Installing
 The modules that are used are defined into `package.json`, to install the packages, open your terminal, go to the theme directory and type: `npm install`. That command will create a directory called `node_modules` and will store all the modules here. 

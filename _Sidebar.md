@@ -6,7 +6,7 @@ Documentation:
 2. [Getting Started](https://github.com/HasteDesign/Haste-Starter/wiki/Getting-Started)  
 	See how to start your project using Haste Starter.
 
-3. [Folder structure](https://github.com/HasteDesign/Haste-Starter/wiki/Folder-structure)  
+3. [Folder Structure](https://github.com/HasteDesign/Haste-Starter/wiki/Folder-structure)  
 	Understanding Haste Starter folder structure.
 
 4. [Npm scripts](https://github.com/HasteDesign/Haste-Starter/wiki/Npm-scripts)  

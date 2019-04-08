@@ -1,3 +1,5 @@
+![Haste Starter: A base theme for developers](https://github.com/HasteDesign/Haste-Starter/raw/master/screenshot.png)
+
 Haste Starter is a fork from [Odin Framework](http://wpod.in/), it's a base WordPress theme designed to be used to create awesome custom themes for your projects. The theme comes with a lot of stuff to speed up your development, like [Twitter Bootstrap](https://getbootstrap.com/), [Composer](https://getcomposer.org/), npm scripts, a set of pre-made base WordPress templates and much more!
 
 If you never developed a theme for WordPress, we recommend you to take a look at first: https://developer.wordpress.org/themes/

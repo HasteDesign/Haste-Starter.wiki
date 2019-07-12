@@ -8,3 +8,4 @@ E você, está pronto para começar a usar o Haste Starter?
 
 1. [Iniciando](https://github.com/HasteDesign/Haste-Starter/wiki/Iniciando)
 2. [Npm scripts](https://github.com/HasteDesign/Haste-Starter/wiki/Scripts-npm)
+3. [Estrutura de pastas](https://github.com/HasteDesign/Haste-Starter/wiki/Estrutura-de-pastas)

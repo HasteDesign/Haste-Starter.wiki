@@ -7,4 +7,4 @@ Se você nunca desenvolveu um tema WordPress, nós recomendamos que você primei
 E você, está pronto para começar a usar o Haste Starter?
 
 1. [Iniciando](https://github.com/HasteDesign/Haste-Starter/wiki/Iniciando)
-2. [Npm scripts](https://github.com/HasteDesign/Haste-Starter/wiki/Npm-scripts-br)
+2. [Npm scripts](https://github.com/HasteDesign/Haste-Starter/wiki/Scripts-npm)

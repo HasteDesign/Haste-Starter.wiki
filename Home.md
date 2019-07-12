@@ -8,3 +8,4 @@ So, are you ready to start using Haste Starter?
 
 1. [Getting Started](https://github.com/HasteDesign/Haste-Starter/wiki/Getting-Started)
 2. [Npm scripts](https://github.com/HasteDesign/Haste-Starter/wiki/Npm-scripts)
+2. [Folder Structure](https://github.com/HasteDesign/Haste-Starter/wiki/Folder-Structure)

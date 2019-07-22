@@ -1,5 +1,5 @@
 # Instalação
-Apenas baixe o Haste Starter e o coloque na sua pasta de temas("themes"), igual qualquer outro tema.
+Apenas baixe o Haste Starter e o coloque na sua pasta de temas ("themes"), igual qualquer outro tema.
 
 ## Search and Replace ("Procure e substitua")
 O Haste Starter serve para ser usado como um tema base, não um tema filho. Dito isso, você pode mudar o nome do tema, o text-domain e o prefixo das funções. Os detalhes do tema base foram definidos no arquivos 'style.css', nele você pode modificar o nome do tema e o text-domain por exemplo.

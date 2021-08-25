@@ -12,25 +12,17 @@
 2. [Template parts](#)
 
 **Automating Tasks**:
-1. [npm scripts](#)
-2. [watch](#)
-3. [build](#)
-4. [sync](#)
-5. [imagemin](#)
-6. [uglify](#)
-7. [lint](#)
-8. [autoprefixer](#)
-9. [babel](#)
+1. [Laravel Mix](#)
 
 **Styles:**
 1. [Using CSS](#)
 2. [Using SASS](#)
-3. [Bootstrap 4](#)
+3. [Bootstrap](#)
 4. [Removing Bootstrap](#)
 
 **Scripts:**
 1. [Enqueue Scripts](#)
-2. [Using ECMAScript6](#)
+2. [Using ESNext](#)
 
 **Others:**
 1. [Helpers](#)
@@ -48,32 +40,24 @@ Documentação:
 1. [O que é o Haste Starter?](#)
 2. [Para quê serve o Haste Starter?](#)
 3. [Instalação](#)
-4. [Não utilize com tema filho](#)  
+4. [Não utilize como tema filho](#)  
 
 **Templates**:
 1. [Visão geral](#)
 2. [Template parts](#)
 
 **Automatizando tarefas**:
-1. [npm scripts](#)
-2. [watch](#)
-3. [build](#)
-4. [sync](#)
-5. [imagemin](#)
-6. [uglify](#)
-7. [lint](#)
-8. [autoprefixer](#)
-9. [babel](#)
+1. [Laravel Mix](#)
 
 **Estilos:**
 1. [Usando CSS](#)
 2. [Usando SASS](#)
-3. [Bootstrap 4](#)
+3. [Bootstrap](#)
 4. [Removendo o Bootstrap](#)
 
 **Scripts:**
 1. [Carregando scripts](#)
-2. [Usando ECMAScript6](#)
+2. [Usando ESNext](#)
 
 **Outros:**
 1. [Funções auxiliares](#)

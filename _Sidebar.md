@@ -5,7 +5,7 @@
 1. [What is Haste Starter?](#)
 2. [What is Haste Starter for?](#)
 3. [Installation](#)
-4. [Don't use a child theme](#)  
+4. [Don't use as a child theme](#)  
 
 **Templates**:
 1. [Overview](#)
